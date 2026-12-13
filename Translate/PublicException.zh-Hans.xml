@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">来源文件自检查以来有所改变。</text>
+  <text key="ender.storage.migration_revision_invalid">出处修订必须正面.</text>
+  <text key="ender.storage.migration_source_missing">源文件无法获取。</text>
+  <text key="ender.storage.migration_stores_identical">迁移需要不同的来源和目标商店。</text>
+</translations>

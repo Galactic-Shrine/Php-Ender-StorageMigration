@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Kildedokumentet er ændret siden inspektionen.</text>
+  <text key="ender.storage.migration_revision_invalid">Kilderevisionen skal være positiv.</text>
+  <text key="ender.storage.migration_source_missing">Kildedokumentet er ikke tilgængeligt.</text>
+  <text key="ender.storage.migration_stores_identical">Migrationen kræver forskellige kilder og mål butikker.</text>
+</translations>

@@ -1,0 +1,4 @@
+ender.storage.source_changed: "O documento cambiou desde a inspección."
+ender.storage.migration_revision_invalid: "A revisión debe ser positiva."
+ender.storage.migration_source_missing: "O documento de orixe non está dispoñible."
+ender.storage.migration_stores_identical: "A migración require diferentes fontes e tendas de destino."

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Dokumenti burues u ndryshua që nga inspektimi.</text>
+  <text key="ender.storage.migration_revision_invalid">Ndryshimi duhet të jetë pozitiv.</text>
+  <text key="ender.storage.migration_source_missing">Dokumenti burues nuk është në dispozicion.</text>
+  <text key="ender.storage.migration_stores_identical">Emigracioni kërkon burime të ndryshme dhe dyqane të synuara.</text>
+</translations>

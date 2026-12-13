@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Od inšpekcie sa zmenil zdrojový dokument.</text>
+  <text key="ender.storage.migration_revision_invalid">Revízia zdroja musí byť pozitívna.</text>
+  <text key="ender.storage.migration_source_missing">Zdrojový dokument nie je k dispozícii.</text>
+  <text key="ender.storage.migration_stores_identical">Migrácia si vyžaduje rôzne zdroje a cieľové sklady.</text>
+</translations>

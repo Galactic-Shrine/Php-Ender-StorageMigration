@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Ti dokumento ket mabigat iti inspeksiyon.</text>
+  <text key="ender.storage.migration_revision_invalid">Agbiruk iti pozitif a revision.</text>
+  <text key="ender.storage.migration_source_missing">Ti dokumento ket isu a mangay-ay.</text>
+  <text key="ender.storage.migration_stores_identical">Ti migración ket kinunana a mangay-ay a mangay-ay ket a mangay-ay a mangay-ay.</text>
+</translations>

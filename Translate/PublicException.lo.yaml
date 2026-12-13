@@ -1,0 +1,4 @@
+ender.storage.source_changed: "ສະຫນັບສະຫນູນການດໍາເນີນການໃນໄລຍະການທົດສອບ."
+ender.storage.migration_revision_invalid: "ການທົບທວນຄືນທີ່ຖືກນໍາໃຊ້ໄດ້ຖືກນໍາໃຊ້ໄດ້."
+ender.storage.migration_source_missing: "ສະພາບແວດລ້ອມທີ່ຖືກນໍາໃຊ້ບໍ່ມີ."
+ender.storage.migration_stores_identical: "ການເດີນທາງຈໍາເປັນຕ້ອງເປັນຫນຶ່ງຂອງການເດີນທາງແລະການເດີນທາງທີ່ແຕກຕ່າງກັນ"

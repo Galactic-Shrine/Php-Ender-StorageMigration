@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ur" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>سرسید دستاویز کی جانچ کے بعد تبدیل ہو گئی۔</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>سرسید کی ترمیم مثبت ہونی چاہیے۔</target></trans-unit>
+      <trans-unit id="ender.storage.migration_source_missing" xml:space="preserve"><source>The source document is unavailable.</source><target>سرسید دستاویز غیر مستند ہے۔</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>ہجرت کے لیے مختلف ذرائع کی ضرورت ہوتی ہے اور ہدف ذخیرہ جات کی ضرورت پڑتی ہے۔</target></trans-unit>
+    </body>
+  </file>
+</xliff>

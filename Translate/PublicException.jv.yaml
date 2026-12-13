@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Dokumen sumber wis diubah wiwit inspeksi."
+ender.storage.migration_revision_invalid: "Tambah tinjauan sumber harus positif."
+ender.storage.migration_source_missing: "Dokumen sumber iki ora ora bisa diakses."
+ender.storage.migration_stores_identical: "Migrasi perlu sumber lan toko sasaran liyane."

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Ny dokam-barotra dia niova hatramin&#x27;ny fanadihadiana.</text>
+  <text key="ender.storage.migration_revision_invalid">Ny fanadihadiana fanadihadiana dia tokony ho tsara.</text>
+  <text key="ender.storage.migration_source_missing">Ny dokam-barotra dia tsy azo jerena.</text>
+  <text key="ender.storage.migration_stores_identical">Ny famindrana dia mila varotra samihafa sy ny taratasy.</text>
+</translations>

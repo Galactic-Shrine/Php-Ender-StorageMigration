@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Das Quelldokument hat sich seit der Inspektion geändert.",
+  "ender.storage.migration_revision_invalid": "Die Quellenrevision muss positiv sein.",
+  "ender.storage.migration_source_missing": "Das Quelldokument ist nicht verfügbar.",
+  "ender.storage.migration_stores_identical": "Die Migration erfordert unterschiedliche Quell- und Zielspeicher."
+}

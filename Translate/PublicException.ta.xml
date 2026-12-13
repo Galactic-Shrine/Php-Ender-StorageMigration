@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">விசாரணைக்குப் பிறகு மாற்றப்பட்டது.</text>
+  <text key="ender.storage.migration_revision_invalid">முகப்பு குறிச்சொற்கள் The source review must be positive.</text>
+  <text key="ender.storage.migration_source_missing">Source document கிடைக்கவில்லை.</text>
+  <text key="ender.storage.migration_stores_identical">இந்த மாதிரி think different type விளம்பரங்கள் தான் add industriesla இப்போ Hot...</text>
+</translations>

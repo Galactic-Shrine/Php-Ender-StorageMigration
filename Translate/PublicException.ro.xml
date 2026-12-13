@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Documentul sursă s-a schimbat de la inspecție.</text>
+  <text key="ender.storage.migration_revision_invalid">Revizuirea sursei trebuie să fie pozitivă.</text>
+  <text key="ender.storage.migration_source_missing">Documentul sursă nu este disponibil.</text>
+  <text key="ender.storage.migration_stores_identical">Migraţia necesită diferite surse şi depozite ţintă.</text>
+</translations>

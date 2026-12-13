@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="gu" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>અત્યાર સુધીમાં અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની અત્યાર સુધીની.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>અત્યાર સુધીમાં કૉંગ્રેસના અંદાજમાં આયોજન કરવામાં આવે છે.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_source_missing" xml:space="preserve"><source>The source document is unavailable.</source><target>Source Document પણ સામાન્ય છે.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>બ્રહ્માંડના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓના આતંકવાદીઓ.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

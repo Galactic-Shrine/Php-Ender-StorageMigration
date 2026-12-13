@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">検査からソース文書が変更されました。</text>
+  <text key="ender.storage.migration_revision_invalid">ソースのリビジョンは肯定的でなければなりません。</text>
+  <text key="ender.storage.migration_source_missing">ソース文書は利用できません。</text>
+  <text key="ender.storage.migration_stores_identical">移行には、異なるソースとターゲットストアが必要です。</text>
+</translations>

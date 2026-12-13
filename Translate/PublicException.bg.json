@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Документът с източника се е променил след проверката.",
+  "ender.storage.migration_revision_invalid": "Прегледът на източника трябва да бъде положителен.",
+  "ender.storage.migration_source_missing": "Документът с източника е недостъпен.",
+  "ender.storage.migration_stores_identical": "Миграцията изисква различни източници и целеви магазини."
+}

@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Lähdeasiakirja muuttui tarkastuksen jälkeen.",
+  "ender.storage.migration_revision_invalid": "Lähdetarkistuksen on oltava myönteinen.",
+  "ender.storage.migration_source_missing": "Lähdeasiakirjaa ei ole saatavilla.",
+  "ender.storage.migration_stores_identical": "Muuttoliike vaatii erilaisia lähde- ja kohdekauppoja."
+}

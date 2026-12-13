@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Dokumen sumber wis diubah wiwit inspeksi.</text>
+  <text key="ender.storage.migration_revision_invalid">Tambah tinjauan sumber harus positif.</text>
+  <text key="ender.storage.migration_source_missing">Dokumen sumber iki ora ora bisa diakses.</text>
+  <text key="ender.storage.migration_stores_identical">Migrasi perlu sumber lan toko sasaran liyane.</text>
+</translations>

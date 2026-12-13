@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Kildedokumentet endret seg siden inspeksjonen."
+ender.storage.migration_revision_invalid: "Kilderevisjonen må være positiv."
+ender.storage.migration_source_missing: "Kildedokumentet er utilgjengelig."
+ender.storage.migration_stores_identical: "Migrasjonen krever ulike kilder og målforretninger."

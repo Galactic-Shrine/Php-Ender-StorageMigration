@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Algdokument on pärast ülevaatust muutunud."
+ender.storage.migration_revision_invalid: "Allika revisjon peab olema positiivne."
+ender.storage.migration_source_missing: "Lähtedokument ei ole kättesaadav."
+ender.storage.migration_stores_identical: "Migratsioon nõuab erinevaid lähte- ja sihtpoode."

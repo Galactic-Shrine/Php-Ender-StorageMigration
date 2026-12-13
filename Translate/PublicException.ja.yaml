@@ -1,0 +1,4 @@
+ender.storage.source_changed: "検査からソース文書が変更されました。"
+ender.storage.migration_revision_invalid: "ソースのリビジョンは肯定的でなければなりません。"
+ender.storage.migration_source_missing: "ソース文書は利用できません。"
+ender.storage.migration_stores_identical: "移行には、異なるソースとターゲットストアが必要です。"

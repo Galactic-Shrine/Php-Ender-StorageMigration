@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">निवेदनानंतर संदेश बदलला आहे.</text>
+  <text key="ender.storage.migration_revision_invalid">संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात संदर्भात.</text>
+  <text key="ender.storage.migration_source_missing">स्रोत दस्तावेज उपलब्ध नाही.</text>
+  <text key="ender.storage.migration_stores_identical">प्रवास वेगवेगळ्या स्रोत आणि लक्ष स्टोर आवश्यक आहे.</text>
+</translations>

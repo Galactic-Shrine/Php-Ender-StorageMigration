@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="sk" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>Od inšpekcie sa zmenil zdrojový dokument.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>Revízia zdroja musí byť pozitívna.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_source_missing" xml:space="preserve"><source>The source document is unavailable.</source><target>Zdrojový dokument nie je k dispozícii.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>Migrácia si vyžaduje rôzne zdroje a cieľové sklady.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

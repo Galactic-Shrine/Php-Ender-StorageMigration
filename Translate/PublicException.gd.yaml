@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Tha i a dèanamh an inspections."
+ender.storage.migration_revision_invalid: "Tha e a 'revision positive."
+ender.storage.migration_source_missing: "The source document is inaccessible."
+ender.storage.migration_stores_identical: "Tha mi a tha thu fìor mu dàimh, fìor mu dàimh, fìor mu dàimh."

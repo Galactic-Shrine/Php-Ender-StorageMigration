@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">အဆိုပါ source document ကိုစစ်ဆေးပြီးနောက်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်ပြန်လည်။</text>
+  <text key="ender.storage.migration_revision_invalid">အဆိုပါ source review ကိုအကြံပြုချက်ဖြစ်ပါတယ်.</text>
+  <text key="ender.storage.migration_source_missing">အဆိုပါ source document ကိုရရှိနိုင်မဟုတ်။</text>
+  <text key="ender.storage.migration_stores_identical">အဆိုပါ Migration အမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစားအမျိုးအစား</text>
+</translations>

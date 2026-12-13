@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "പരിശോധന മുതൽ ഈ വസ്തുത മാറുന്നു.",
+  "ender.storage.migration_revision_invalid": "ശേഖരത്തിന്റെ പരിചയമാണ് നല്ലത്.",
+  "ender.storage.migration_source_missing": "ഫയൽ രേഖ ലഭ്യമല്ല.",
+  "ender.storage.migration_stores_identical": "വ്യത്യസ്ത വിതരണവും ലക്ഷ്യവും വേണം."
+}

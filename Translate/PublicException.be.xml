@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Упершыню прайшоў у тры туры, дзе фінал — з аркестрам.</text>
+  <text key="ender.storage.migration_revision_invalid">Яго выкарыстоўваюць банкі для правядзення валютных аперацый.</text>
+  <text key="ender.storage.migration_source_missing">Выдавецтва не даступна.</text>
+  <text key="ender.storage.migration_stores_identical">Але гэта могуць быць і вулічныя акцыі, і перформансы.</text>
+</translations>

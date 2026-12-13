@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">מסמך המקור השתנה מאז הבדיקה.</text>
+  <text key="ender.storage.migration_revision_invalid">תיקון המקור חייב להיות חיובי.</text>
+  <text key="ender.storage.migration_source_missing">מסמך המקור אינו זמין.</text>
+  <text key="ender.storage.migration_stores_identical">הגירה דורשת מקורות שונים וחנות מטרות.</text>
+</translations>

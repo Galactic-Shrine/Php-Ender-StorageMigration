@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Эдүүлбэрны документ шалгалт дараа өөрчилж байна."
+ender.storage.migration_revision_invalid: "Дараа нь эх үүсгэлийн шинэчлэл нь сайн байх ёстой."
+ender.storage.migration_source_missing: "Дараа нь хэлбэртэй документ байдаггүй."
+ender.storage.migration_stores_identical: "Миграцийн нь янз бүрийн эх үүсвэр, гол гарын авлага хэрэгтэй."

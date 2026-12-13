@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>The source document changed since inspection. - N&#x27;ihi na ihe ndị na-akpọ ihe ndị na-akpọ ihe ndị na-akpọ.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>The source review must be positive.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>The migration chọrọ dị iche iche n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

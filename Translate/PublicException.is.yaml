@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Hugbúnaðinn breytist eftir athygli."
+ender.storage.migration_revision_invalid: "Ákvarðan skal vera jákvætt."
+ender.storage.migration_source_missing: "Sjölldokumentin er ekki til staðar."
+ender.storage.migration_stores_identical: "Migranti krefst mismunandi kjarna og markmið kaup."

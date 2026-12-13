@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">La fontodokumento ŝanĝiĝis ekde inspektado.</text>
+  <text key="ender.storage.migration_revision_invalid">La fonto revizio devas esti pozitiva.</text>
+  <text key="ender.storage.migration_source_missing">La fonta dokumento estas neatingebla.</text>
+  <text key="ender.storage.migration_stores_identical">La migrado postulas malsaman fonton kaj celbutikojn.</text>
+</translations>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">D&#x27;Quelle gëtt nach der Inspektioun geändert.</text>
+  <text key="ender.storage.migration_revision_invalid">D&#x27;Revision muss positiv sinn.</text>
+  <text key="ender.storage.migration_source_missing">D&#x27;Qualitéit Dokument ass un verfügbar.</text>
+  <text key="ender.storage.migration_stores_identical">D&#x27;Migratioun erfordert unterschiedlech Quelle an Zielgeschäfte.</text>
+</translations>

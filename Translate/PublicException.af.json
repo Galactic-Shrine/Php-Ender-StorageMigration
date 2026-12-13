@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Die oorspronklike dokumente verander na die inspeksie.",
+  "ender.storage.migration_revision_invalid": "Die oorspronklike herziening moet positief wees.",
+  "ender.storage.migration_source_missing": "Die brondokument is nie beskikbaar nie.",
+  "ender.storage.migration_stores_identical": "Die migrasie vereis verskillende bron en doelwinkels."
+}

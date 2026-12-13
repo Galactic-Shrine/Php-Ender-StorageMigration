@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">សៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅ</text>
+  <text key="ender.storage.migration_revision_invalid">ការពិនិត្យឡើងវិញការផ្លាស់ប្តូរនេះត្រូវតែមានប្រសិទ្ធិភាព។</text>
+  <text key="ender.storage.migration_source_missing">សៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅសៀវភៅ</text>
+  <text key="ender.storage.migration_stores_identical">ការធ្វើដំណើរតម្រូវការជាផ្នែកផ្សេងទៀតនិងផ្នែកផ្សេងទៀតនៃផ្នែកផ្សេងទៀត។</text>
+</translations>

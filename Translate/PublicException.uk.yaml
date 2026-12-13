@@ -1,0 +1,4 @@
+ender.storage.source_changed: "З огляду на те, що вихідний документ змінився з огляду."
+ender.storage.migration_revision_invalid: "Видання має бути позитивним."
+ender.storage.migration_source_missing: "Документ джерела недоступний."
+ender.storage.migration_stores_identical: "Міграція вимагає різних джерел і цільових магазинів."

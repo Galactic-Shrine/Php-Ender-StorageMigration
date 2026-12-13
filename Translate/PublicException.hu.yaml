@@ -1,0 +1,4 @@
+ender.storage.source_changed: "A forrásdokumentum az ellenőrzés óta megváltozott."
+ender.storage.migration_revision_invalid: "A forrás-felülvizsgálatnak pozitívnak kell lennie."
+ender.storage.migration_source_missing: "A forrásdokumentum nem áll rendelkezésre."
+ender.storage.migration_stores_identical: "A migrációhoz különböző forrásokra és célraktárakra van szükség."

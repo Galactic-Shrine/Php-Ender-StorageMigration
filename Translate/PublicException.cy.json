@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Mae'r ffatri yn cael ei ffatri yn cael eu ffatri yn cael eu ffatri yn cael eu ffatri yn cael eu ffatri.",
+  "ender.storage.migration_revision_invalid": "Mae'r cynnyrch yn cael eu cynnyrch yn cael eu cynnyrch positiv.",
+  "ender.storage.migration_source_missing": "Mae'r ffatri yn cael ei ddefnyddio yn y ffatri.",
+  "ender.storage.migration_stores_identical": "Mae'r migratori yn cael ei ddefnyddio yn y rhan fwyaf o'r cwsmeriaid a cwsmeriaid."
+}

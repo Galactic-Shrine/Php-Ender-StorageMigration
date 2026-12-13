@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Исходный документ изменился с момента проверки.",
+  "ender.storage.migration_revision_invalid": "Пересмотр источника должен быть положительным.",
+  "ender.storage.migration_source_missing": "Исходный документ отсутствует.",
+  "ender.storage.migration_stores_identical": "Миграция требует различных источников и целевых магазинов."
+}

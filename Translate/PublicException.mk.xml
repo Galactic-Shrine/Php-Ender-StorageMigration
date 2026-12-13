@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Изворот на документот се менува од инспекцијата.</text>
+  <text key="ender.storage.migration_revision_invalid">Изворната ревизија мора да биде позитивна.</text>
+  <text key="ender.storage.migration_source_missing">Изворниот документ не е достапен.</text>
+  <text key="ender.storage.migration_stores_identical">Миграцијата бара различни извори и целни продавници.</text>
+</translations>

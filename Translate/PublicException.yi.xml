@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">דער דימוי איז שינוי מאז דער דימוי.</text>
+  <text key="ender.storage.migration_revision_invalid">דעריבער דעריבער דעריבער דעריבער דעריבער דעריבער דעריבער.</text>
+  <text key="ender.storage.migration_source_missing">אין די מקור.</text>
+  <text key="ender.storage.migration_stores_identical">די מיגאַנס זקוקים די שונה מקור און מטרה חנויות.</text>
+</translations>

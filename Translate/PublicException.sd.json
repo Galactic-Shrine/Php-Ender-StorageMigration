@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "ان کان پوءِ اصل مضمون بدلندي آهي.",
+  "ender.storage.migration_revision_invalid": "اصل نظريت مثبت آهي.",
+  "ender.storage.migration_source_missing": "اصل مضمون دستیاب نه آهي.",
+  "ender.storage.migration_stores_identical": "انهن لاءِ مختلف مصدرن ۽ مقصدن جي دکانن جي ضرورت آهي."
+}

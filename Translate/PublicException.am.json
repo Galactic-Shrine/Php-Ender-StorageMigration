@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "የሙከራዎች በኋላ የሙከራዎች የተወሰነ የሙከራዎች ይሆናል.",
+  "ender.storage.migration_revision_invalid": "የኃይል ጥቅል ይሆናል.",
+  "ender.storage.migration_source_missing": "ፎቶን ፎቶን አግኝቷል.",
+  "ender.storage.migration_stores_identical": "መጓጓዣ የተለያዩ ምልክት እና ንድፍ ገበያዎች ያስፈልጋል."
+}

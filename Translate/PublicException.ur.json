@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "سرسید دستاویز کی جانچ کے بعد تبدیل ہو گئی۔",
+  "ender.storage.migration_revision_invalid": "سرسید کی ترمیم مثبت ہونی چاہیے۔",
+  "ender.storage.migration_source_missing": "سرسید دستاویز غیر مستند ہے۔",
+  "ender.storage.migration_stores_identical": "ہجرت کے لیے مختلف ذرائع کی ضرورت ہوتی ہے اور ہدف ذخیرہ جات کی ضرورت پڑتی ہے۔"
+}

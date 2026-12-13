@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">El documento fuente cambió desde la inspección.</text>
+  <text key="ender.storage.migration_revision_invalid">La revisión de la fuente debe ser positiva.</text>
+  <text key="ender.storage.migration_source_missing">El documento fuente no está disponible.</text>
+  <text key="ender.storage.migration_stores_identical">La migración requiere diferentes fuentes y tiendas de destino.</text>
+</translations>

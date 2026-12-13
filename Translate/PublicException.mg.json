@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Ny dokam-barotra dia niova hatramin'ny fanadihadiana.",
+  "ender.storage.migration_revision_invalid": "Ny fanadihadiana fanadihadiana dia tokony ho tsara.",
+  "ender.storage.migration_source_missing": "Ny dokam-barotra dia tsy azo jerena.",
+  "ender.storage.migration_stores_identical": "Ny famindrana dia mila varotra samihafa sy ny taratasy."
+}

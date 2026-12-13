@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Ang dokumentong pinagkunan ay nagbago mula nang siyasatin ito."
+ender.storage.migration_revision_invalid: "Ang source rebisyon ay dapat na positibo."
+ender.storage.migration_source_missing: "Ang dokumentong pinagkunan ay hindi makukuha."
+ender.storage.migration_stores_identical: "Ang pandarayuhan ay nangangailangan ng iba't ibang mapagkukunan at pinupuntiryang mga tindahan."

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Հիմնական հոդված՝ Հրատարակման ժամանակը փոխվել է.</text>
+  <text key="ender.storage.migration_revision_invalid">Կրթության արդյունքները պետք է լինեն բարի.</text>
+  <text key="ender.storage.migration_source_missing">Հիմնական հոդված՝ Գրքերի գաղտնիությունը չունի.</text>
+  <text key="ender.storage.migration_stores_identical">Ճանապարհորդության համար անհրաժեշտ է տարբեր գումարներ եւ նպատակային խանութներ:</text>
+</translations>

@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Källadokumentet ändrades sedan inspektionen."
+ender.storage.migration_revision_invalid: "Källans revidering måste vara positiv."
+ender.storage.migration_source_missing: "Källadokumentet är inte tillgängligt."
+ender.storage.migration_stores_identical: "Migreringen kräver olika källa och målbutiker."

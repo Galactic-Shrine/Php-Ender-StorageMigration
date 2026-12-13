@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "原始文件自查取后已更改。",
+  "ender.storage.migration_revision_invalid": "源碼修正必須是正的。",
+  "ender.storage.migration_source_missing": "有來源文件沒有取出。",
+  "ender.storage.migration_stores_identical": "移出需要不同的來源和目標商店."
+}

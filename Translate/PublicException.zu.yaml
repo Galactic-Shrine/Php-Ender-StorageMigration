@@ -1,0 +1,4 @@
+ender.storage.source_changed: "I-akhawunti yokuqala kubadilika kusukela ku-inspection."
+ender.storage.migration_revision_invalid: "Umthamo yokuqala kufanele kuyinto iyatholakala."
+ender.storage.migration_source_missing: "I-Document isikhwama."
+ender.storage.migration_stores_identical: "Ukucaciswa isizindiza isizindiza isizindiza isizindiza isizindiza"

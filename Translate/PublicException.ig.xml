@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">The source document changed since inspection. - N&#x27;ihi na ihe ndị na-akpọ ihe ndị na-akpọ ihe ndị na-akpọ.</text>
+  <text key="ender.storage.migration_revision_invalid">The source review must be positive.</text>
+  <text key="ender.storage.migration_stores_identical">The migration chọrọ dị iche iche n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime n&#x27;ime.</text>
+</translations>

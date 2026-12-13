@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Pwodwi dokiman te modifye soti nan inspeksyon.</text>
+  <text key="ender.storage.migration_revision_invalid">Yon revizyon kay an dwe pozitif.</text>
+  <text key="ender.storage.migration_source_missing">Dokiman kay yo pa disponib.</text>
+  <text key="ender.storage.migration_stores_identical">Migrasyon bezwen kay diferan ak zòn sasyon.</text>
+</translations>

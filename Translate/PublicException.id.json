@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Dokumen sumber berubah sejak pemeriksaan.",
+  "ender.storage.migration_revision_invalid": "Revisi sumber mesti positif.",
+  "ender.storage.migration_source_missing": "Dokumen sumber tidak tersedia.",
+  "ender.storage.migration_stores_identical": "Migrasi membutuhkan sumber yang berbeda dan toko target."
+}

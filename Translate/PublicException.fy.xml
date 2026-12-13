@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">De oorspronklike dokumint is yn de inspeksje gewoan.</text>
+  <text key="ender.storage.migration_revision_invalid">De oorspronklike oorsprongske oorsprongske oorsprongske oorsprongske oorsprongske oorsprongske oorsprong.</text>
+  <text key="ender.storage.migration_source_missing">De oorsprongdokument is noch oanbod.</text>
+  <text key="ender.storage.migration_stores_identical">De migrasje krekt ferskillende oaren en doelwinkels.</text>
+</translations>

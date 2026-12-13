@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Изворни документ се мења од инспекције.",
+  "ender.storage.migration_revision_invalid": "Извор ревизије мора бити позитиван.",
+  "ender.storage.migration_source_missing": "Изворни документ није доступан.",
+  "ender.storage.migration_stores_identical": "Миграција захтева различите изворе и циљне продавнице."
+}

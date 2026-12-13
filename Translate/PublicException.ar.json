@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "تغيّر المستند المصدر بعد فحصه.",
+  "ender.storage.migration_revision_invalid": "ويجب أن يكون تنقيح المصدر إيجابياً.",
+  "ender.storage.migration_source_missing": "المستند المصدر غير متاح.",
+  "ender.storage.migration_stores_identical": "وتحتاج الهجرة إلى مخازن مختلفة للمصادر والأهداف."
+}

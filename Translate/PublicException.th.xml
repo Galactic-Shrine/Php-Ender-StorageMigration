@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">เอกสารต้นฉบับมีการเปลี่ยนแปลงตั้งแต่การตรวจสอบ</text>
+  <text key="ender.storage.migration_revision_invalid">การแก้ไขแหล่งจะต้องเป็นบวก</text>
+  <text key="ender.storage.migration_source_missing">ไม่มีเอกสารต้นฉบับอยู่</text>
+  <text key="ender.storage.migration_stores_identical">การ ย้าย ถิ่น ต้อง มี แหล่ง ที่ ต่าง ออก ไป และ มี เป้า หมาย ใน ร้าน ค้า.</text>
+</translations>

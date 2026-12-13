@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Het brondocument is veranderd sinds de inspectie."
+ender.storage.migration_revision_invalid: "De bronrevisie moet positief zijn."
+ender.storage.migration_source_missing: "Het brondocument is niet beschikbaar."
+ender.storage.migration_stores_identical: "De migratie vereist verschillende bron- en doelvoorraden."

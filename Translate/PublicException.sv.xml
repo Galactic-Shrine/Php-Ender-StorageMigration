@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Källadokumentet ändrades sedan inspektionen.</text>
+  <text key="ender.storage.migration_revision_invalid">Källans revidering måste vara positiv.</text>
+  <text key="ender.storage.migration_source_missing">Källadokumentet är inte tillgängligt.</text>
+  <text key="ender.storage.migration_stores_identical">Migreringen kräver olika källa och målbutiker.</text>
+</translations>

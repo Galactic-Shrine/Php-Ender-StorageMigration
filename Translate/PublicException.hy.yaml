@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Հիմնական հոդված՝ Հրատարակման ժամանակը փոխվել է."
+ender.storage.migration_revision_invalid: "Կրթության արդյունքները պետք է լինեն բարի."
+ender.storage.migration_source_missing: "Հիմնական հոդված՝ Գրքերի գաղտնիությունը չունի."
+ender.storage.migration_stores_identical: "Ճանապարհորդության համար անհրաժեշտ է տարբեր գումարներ եւ նպատակային խանութներ:"

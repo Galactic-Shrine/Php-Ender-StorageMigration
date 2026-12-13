@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Булак документ текшерүүдөн бери өзгөргөн.",
+  "ender.storage.migration_revision_invalid": "Булакты кайра карап чыгуу оң болушу керек.",
+  "ender.storage.migration_source_missing": "Булак документ жеткиликтүү эмес.",
+  "ender.storage.migration_stores_identical": "Миграция ар кандай булак жана максаттуу дүкөндөрдү талап кылат."
+}

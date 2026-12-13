@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">تغيّر المستند المصدر بعد فحصه.</text>
+  <text key="ender.storage.migration_revision_invalid">ويجب أن يكون تنقيح المصدر إيجابياً.</text>
+  <text key="ender.storage.migration_source_missing">المستند المصدر غير متاح.</text>
+  <text key="ender.storage.migration_stores_identical">وتحتاج الهجرة إلى مخازن مختلفة للمصادر والأهداف.</text>
+</translations>

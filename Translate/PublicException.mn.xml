@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Эдүүлбэрны документ шалгалт дараа өөрчилж байна.</text>
+  <text key="ender.storage.migration_revision_invalid">Дараа нь эх үүсгэлийн шинэчлэл нь сайн байх ёстой.</text>
+  <text key="ender.storage.migration_source_missing">Дараа нь хэлбэртэй документ байдаггүй.</text>
+  <text key="ender.storage.migration_stores_identical">Миграцийн нь янз бүрийн эх үүсвэр, гол гарын авлага хэрэгтэй.</text>
+</translations>

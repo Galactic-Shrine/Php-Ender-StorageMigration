@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">El document origen ha canviat des de la inspecció.</text>
+  <text key="ender.storage.migration_revision_invalid">La revisió del codi font ha de ser positiva.</text>
+  <text key="ender.storage.migration_source_missing">El document origen no està disponible.</text>
+  <text key="ender.storage.migration_stores_identical">La migració requereix diferents fonts i botigues de destí.</text>
+</translations>

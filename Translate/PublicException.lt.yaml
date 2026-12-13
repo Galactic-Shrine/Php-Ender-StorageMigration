@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Pradinis dokumentas nuo patikrinimo buvo pakeistas."
+ender.storage.migration_revision_invalid: "Šaltinio peržiūra turi būti teigiama."
+ender.storage.migration_source_missing: "Šaltinio dokumentas neprieinamas."
+ender.storage.migration_stores_identical: "Migracija reikalauja skirtingų šaltinių ir tikslinių atsargų."

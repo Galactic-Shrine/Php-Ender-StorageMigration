@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Documentul sursă s-a schimbat de la inspecție."
+ender.storage.migration_revision_invalid: "Revizuirea sursei trebuie să fie pozitivă."
+ender.storage.migration_source_missing: "Documentul sursă nu este disponibil."
+ender.storage.migration_stores_identical: "Migraţia necesită diferite surse şi depozite ţintă."

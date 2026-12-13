@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Ibhizinisi lokukhipha lokukhipha.",
+  "ender.storage.migration_revision_invalid": "Umhlahlandlela lokukhipha lokukhipha.",
+  "ender.storage.migration_source_missing": "Iwebhusayithi yewebhusayithi yewebhusayithi yewebhusayithi.",
+  "ender.storage.migration_stores_identical": "Umhlahlandlela ukunakekelwa kwebhizinisi."
+}

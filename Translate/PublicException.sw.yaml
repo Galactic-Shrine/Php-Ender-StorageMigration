@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Taarifa ya habari ilibadilika tangu uchunguzi ulipofanyika."
+ender.storage.migration_revision_invalid: "Uchunguzi wa chanzo lazima uwe mzuri."
+ender.storage.migration_source_missing: "Taarifa ya chanzo haiwezi kupatikana."
+ender.storage.migration_stores_identical: "Uhamiaji unahitaji chanzo tofauti na maduka ya lengo."

@@ -2,6 +2,7 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\StorageMigration;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use GalacticShrine\Ender\Storage\DocumentCodec;
 use GalacticShrine\Ender\Storage\Exception\StorageConflictException;
 use GalacticShrine\Ender\Storage\VersionedStoreInterface;
@@ -14,7 +15,10 @@ final class DocumentMigrator
         private readonly VersionedStoreInterface $Target,
     ) {
         if ($Source === $Target) {
-            throw new \InvalidArgumentException('Source and target must be different stores.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Source and target must be different stores.'),
+                'ender.storage.migration_stores_identical',
+            );
         }
     }
 
@@ -31,12 +35,15 @@ final class DocumentMigrator
     public function Copy(string $Key, int $ExpectedSourceRevision, int $ExpectedTargetRevision = 0): MigrationResult
     {
         if ($ExpectedSourceRevision < 1) {
-            throw new \InvalidArgumentException('Expected source revision must be positive.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Expected source revision must be positive.'),
+                'ender.storage.migration_revision_invalid',
+            );
         }
         DocumentCodec::CheckRevision($ExpectedTargetRevision);
         $Source = $this->Snapshot($Key);
         if ($Source['revision'] !== $ExpectedSourceRevision) {
-            throw new StorageConflictException('Source document changed since inspection.');
+            throw StorageConflictException::ForPublicMessage('ender.storage.source_changed', 'The source document changed since inspection.', 'Source document changed since inspection.');
         }
         $Hash = hash('sha256', DocumentCodec::Encode($Source['data']));
         $Revision = $this->Target->Save($Key, $ExpectedTargetRevision, $Source['data']);
@@ -59,7 +66,10 @@ final class DocumentMigrator
         DocumentCodec::CheckKey($Key);
         $Document = $this->Source->Load($Key);
         if ($Document['revision'] === 0) {
-            throw new \OutOfBoundsException('Source document does not exist.');
+            throw ExceptionMessages::Attach(
+                new \OutOfBoundsException('Source document does not exist.'),
+                'ender.storage.migration_source_missing',
+            );
         }
         return $Document;
     }

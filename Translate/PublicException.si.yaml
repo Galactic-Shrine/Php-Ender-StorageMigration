@@ -1,0 +1,4 @@
+ender.storage.source_changed: "පරීක්ෂණයෙන් පසුව මූලික ලිපිනය වෙනස් වී ඇත."
+ender.storage.migration_revision_invalid: "ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල ප්රතිඵල විය යුතුය."
+ender.storage.migration_source_missing: "මූලාශ් ර ලිපිනය ලබා ගත නොහැකි වේ."
+ender.storage.migration_stores_identical: "ප් රචාරය විවිධ මූලාශ් ර සහ ඉලක්ක වෙළඳපොළ අවශ්ය වේ."

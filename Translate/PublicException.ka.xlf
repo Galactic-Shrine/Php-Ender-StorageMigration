@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ka" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>გამოგზავნილია: 16 Jul, 2017 · პროფილი · პირადი მიმოწერა · ჩატი · ჩატი · ელფოსტა</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>ადიიიიიიიიიი რაააააააააააააააააააააააააააააააააააააააააააააააააააააააააააააააააააააა</target></trans-unit>
+      <trans-unit id="ender.storage.migration_source_missing" xml:space="preserve"><source>The source document is unavailable.</source><target>The source document is unavailable (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) (ქართულად) ფილმები ქართულად) ფილმები ქართულად ონლაინში ონლაინში ონლაინში ონლაინში ონლაინში</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>Migration requires different source and target stores (რუსთავი 2 მილიარდ დოლარი) (რუსთავი 2 მილიარდ დოლარი)</target></trans-unit>
+    </body>
+  </file>
+</xliff>

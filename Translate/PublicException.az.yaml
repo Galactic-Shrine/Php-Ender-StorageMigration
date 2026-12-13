@@ -1,0 +1,4 @@
+ender.storage.source_changed: "məhsul məlumatdan dəyişdirilmişdir."
+ender.storage.migration_revision_invalid: "mövcud reaksiya müsabiqə olmalıdır."
+ender.storage.migration_source_missing: "mövcuddur."
+ender.storage.migration_stores_identical: "Miqrasiya müxtəlif məhsul və hedef mağazalar edir."

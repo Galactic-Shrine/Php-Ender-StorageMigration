@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">문서는 검사 이후 변경됩니다.</text>
+  <text key="ender.storage.migration_revision_invalid">소스 개정은 긍정적이어야한다.</text>
+  <text key="ender.storage.migration_source_missing">소스 문서는 사용할 수 없습니다.</text>
+  <text key="ender.storage.migration_stores_identical">마이그레이션은 다른 소스와 대상 상점이 필요합니다.</text>
+</translations>

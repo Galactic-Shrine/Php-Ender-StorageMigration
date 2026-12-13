@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Kaynak belgesi denetimden beri değişti."
+ender.storage.migration_revision_invalid: "Kaynak revizyonu olumlu olmalıdır."
+ender.storage.migration_source_missing: "Kaynak belgesi mevcut değildir."
+ender.storage.migration_stores_identical: "Göç farklı kaynak ve hedef mağazaları gerektirir."

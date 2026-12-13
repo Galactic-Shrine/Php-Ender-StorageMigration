@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Το έγγραφο πηγής άλλαξε από την επιθεώρηση.",
+  "ender.storage.migration_revision_invalid": "Η αναθεώρηση της πηγής πρέπει να είναι θετική.",
+  "ender.storage.migration_source_missing": "Το έγγραφο πηγής δεν είναι διαθέσιμο.",
+  "ender.storage.migration_stores_identical": "Η μετανάστευση απαιτεί διαφορετική πηγή και στοχοθετημένα καταστήματα."
+}

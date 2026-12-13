@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="kn" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>Subscribe to Filmibeat Kannada ಅಮೆರಿಕದ ಅಮೆರಿಕದ ಅಮೆರಿಕದ ಅಮೆರಿಕದ ಅಮೆರಿಕದ ಅಮೆರಿಕದ ಅಮೆರಿಕದ ಅಮೆರಿಕದ ಅಮೆರಿಕ.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>ಛಾಯಾಗ್ರಾಹಕನಿಂದ ಛಾಯಾಗ್ರಾಹಕನಿಂದ ಛಾಯಾಗ್ರಾಹಕನಿಂದ ಛಾಯಾಗ್ರಾಹಕನಿಂದ ಛಾಯಾಗ್ರಾಹಕನಿಂದ</target></trans-unit>
+      <trans-unit id="ender.storage.migration_source_missing" xml:space="preserve"><source>The source document is unavailable.</source><target>source document ಇತ್ಯಾದಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್ ಮತ್ತು ಮಂಜುನಾಥ್.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

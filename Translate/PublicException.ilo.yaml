@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Ti dokumento ket mabigat iti inspeksiyon."
+ender.storage.migration_revision_invalid: "Agbiruk iti pozitif a revision."
+ender.storage.migration_source_missing: "Ti dokumento ket isu a mangay-ay."
+ender.storage.migration_stores_identical: "Ti migración ket kinunana a mangay-ay a mangay-ay ket a mangay-ay a mangay-ay."

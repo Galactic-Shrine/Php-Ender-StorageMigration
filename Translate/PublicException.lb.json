@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "D'Quelle gëtt nach der Inspektioun geändert.",
+  "ender.storage.migration_revision_invalid": "D'Revision muss positiv sinn.",
+  "ender.storage.migration_source_missing": "D'Qualitéit Dokument ass un verfügbar.",
+  "ender.storage.migration_stores_identical": "D'Migratioun erfordert unterschiedlech Quelle an Zielgeschäfte."
+}

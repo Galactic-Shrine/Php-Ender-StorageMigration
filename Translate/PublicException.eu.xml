@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Iturburuko dokumentua aldatu egin da ikuskapenetik.</text>
+  <text key="ender.storage.migration_revision_invalid">Iturburuko berrikuspena positiboa izan behar du.</text>
+  <text key="ender.storage.migration_source_missing">Iturburuko dokumentua ez dago eskuragarri.</text>
+  <text key="ender.storage.migration_stores_identical">Migrazioak iturburu eta helburuko biltegi desberdinak behar ditu.</text>
+</translations>

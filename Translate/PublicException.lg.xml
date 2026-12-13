@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Inyanikadi: Inyanikadi:</text>
+  <text key="ender.storage.migration_revision_invalid">Buli Buli Buli Buli Buli</text>
+  <text key="ender.storage.migration_source_missing">Inyanisi ya awagula.</text>
+  <text key="ender.storage.migration_stores_identical">Migration ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku ku.</text>
+</translations>

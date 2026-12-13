@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">এই সূত্রটি পরীক্ষা করার পর থেকে পাওয়া তথ্যগুলি পরিবর্তিত হয়েছে ।</text>
+  <text key="ender.storage.migration_revision_invalid">উৎসের সংশোধন অবশ্যই ইতিবাচক হতে হবে।</text>
+  <text key="ender.storage.migration_source_missing">উৎসের স্ট্রিম উপলব্ধ নয়।</text>
+  <text key="ender.storage.migration_stores_identical">অভিবাসনের জন্য ভিন্ন উৎস এবং টার্গেট স্টোর প্রয়োজন।</text>
+</translations>

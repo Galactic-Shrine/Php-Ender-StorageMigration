@@ -1,0 +1,4 @@
+ender.storage.source_changed: "מסמך המקור השתנה מאז הבדיקה."
+ender.storage.migration_revision_invalid: "תיקון המקור חייב להיות חיובי."
+ender.storage.migration_source_missing: "מסמך המקור אינו זמין."
+ender.storage.migration_stores_identical: "הגירה דורשת מקורות שונים וחנות מטרות."

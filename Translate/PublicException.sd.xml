@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">ان کان پوءِ اصل مضمون بدلندي آهي.</text>
+  <text key="ender.storage.migration_revision_invalid">اصل نظريت مثبت آهي.</text>
+  <text key="ender.storage.migration_source_missing">اصل مضمون دستیاب نه آهي.</text>
+  <text key="ender.storage.migration_stores_identical">انهن لاءِ مختلف مصدرن ۽ مقصدن جي دکانن جي ضرورت آهي.</text>
+</translations>

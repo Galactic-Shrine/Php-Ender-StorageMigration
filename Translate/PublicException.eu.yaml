@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Iturburuko dokumentua aldatu egin da ikuskapenetik."
+ender.storage.migration_revision_invalid: "Iturburuko berrikuspena positiboa izan behar du."
+ender.storage.migration_source_missing: "Iturburuko dokumentua ez dago eskuragarri."
+ender.storage.migration_stores_identical: "Migrazioak iturburu eta helburuko biltegi desberdinak behar ditu."

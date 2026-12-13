@@ -1,0 +1,4 @@
+ender.storage.source_changed: "Pwodwi dokiman te modifye soti nan inspeksyon."
+ender.storage.migration_revision_invalid: "Yon revizyon kay an dwe pozitif."
+ender.storage.migration_source_missing: "Dokiman kay yo pa disponib."
+ender.storage.migration_stores_identical: "Migrasyon bezwen kay diferan ak zòn sasyon."

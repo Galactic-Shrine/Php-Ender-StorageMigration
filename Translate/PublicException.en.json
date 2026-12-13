@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "The source document changed since inspection.",
+  "ender.storage.migration_revision_invalid": "The source revision must be positive.",
+  "ender.storage.migration_source_missing": "The source document is unavailable.",
+  "ender.storage.migration_stores_identical": "The migration requires different source and target stores."
+}

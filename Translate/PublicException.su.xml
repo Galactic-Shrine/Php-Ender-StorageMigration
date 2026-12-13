@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Dokumen sumberna diubah ku inspeksi.</text>
+  <text key="ender.storage.migration_revision_invalid">Ieu perlu dipertimbangkeun positif.</text>
+  <text key="ender.storage.migration_source_missing">Dokumen sumber ieu teu tersedia.</text>
+  <text key="ender.storage.migration_stores_identical">Migrasi kudu sumber béda jeung toko sasaran.</text>
+</translations>

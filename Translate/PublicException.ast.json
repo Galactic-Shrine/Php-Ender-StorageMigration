@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "El documentu de fonte cambió dende la inspección.",
+  "ender.storage.migration_revision_invalid": "La revisión de la fonte tien de ser positiva.",
+  "ender.storage.migration_source_missing": "El documentu de fonte ye inaccesible.",
+  "ender.storage.migration_stores_identical": "La migración requieren distintes fontes y tiendes alcuéntrase."
+}

@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "परीक्षणका लागि आधार परिवर्तन भएको छ ।",
+  "ender.storage.migration_revision_invalid": "त्यसको परिणाम सकारात्मक र सकारात्मक हो ।",
+  "ender.storage.migration_source_missing": "स्रोत दस्तावेज उपलब्ध छैन ।",
+  "ender.storage.migration_stores_identical": "यसका विभिन्न स्रोतहरू तथा लक्ष्य स्टोरहरू आवश्यक छ।"
+}

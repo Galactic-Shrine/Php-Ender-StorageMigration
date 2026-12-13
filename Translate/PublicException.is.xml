@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Hugbúnaðinn breytist eftir athygli.</text>
+  <text key="ender.storage.migration_revision_invalid">Ákvarðan skal vera jákvætt.</text>
+  <text key="ender.storage.migration_source_missing">Sjölldokumentin er ekki til staðar.</text>
+  <text key="ender.storage.migration_stores_identical">Migranti krefst mismunandi kjarna og markmið kaup.</text>
+</translations>

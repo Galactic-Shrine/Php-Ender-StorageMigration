@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="br" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>D&#x27;Arte a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m a&#x27;m</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>Sa&#x27; e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e e</target></trans-unit>
+      <trans-unit id="ender.storage.migration_source_missing" xml:space="preserve"><source>The source document is unavailable.</source><target>D&#x27;Arte e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>D&#x27;imigrants e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e</target></trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Булак документ текшерүүдөн бери өзгөргөн.</text>
+  <text key="ender.storage.migration_revision_invalid">Булакты кайра карап чыгуу оң болушу керек.</text>
+  <text key="ender.storage.migration_source_missing">Булак документ жеткиликтүү эмес.</text>
+  <text key="ender.storage.migration_stores_identical">Миграция ар кандай булак жана максаттуу дүкөндөрдү талап кылат.</text>
+</translations>

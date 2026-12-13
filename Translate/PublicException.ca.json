@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "El document origen ha canviat des de la inspecció.",
+  "ender.storage.migration_revision_invalid": "La revisió del codi font ha de ser positiva.",
+  "ender.storage.migration_source_missing": "El document origen no està disponible.",
+  "ender.storage.migration_stores_identical": "La migració requereix diferents fonts i botigues de destí."
+}

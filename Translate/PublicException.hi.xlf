@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="hi" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.storage.source_changed" xml:space="preserve"><source>The source document changed since inspection.</source><target>स्रोत दस्तावेज़ निरीक्षण के बाद से बदल गया।</target></trans-unit>
+      <trans-unit id="ender.storage.migration_revision_invalid" xml:space="preserve"><source>The source revision must be positive.</source><target>स्रोत संशोधन सकारात्मक होना चाहिए।</target></trans-unit>
+      <trans-unit id="ender.storage.migration_source_missing" xml:space="preserve"><source>The source document is unavailable.</source><target>स्रोत दस्तावेज अनुपलब्ध है।</target></trans-unit>
+      <trans-unit id="ender.storage.migration_stores_identical" xml:space="preserve"><source>The migration requires different source and target stores.</source><target>माइग्रेशन के लिए विभिन्न स्रोत और लक्ष्य स्टोर की आवश्यकता होती है।</target></trans-unit>
+    </body>
+  </file>
+</xliff>

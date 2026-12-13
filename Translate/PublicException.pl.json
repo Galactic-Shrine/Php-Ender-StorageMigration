@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "Dokument źródłowy zmienił się od czasu inspekcji.",
+  "ender.storage.migration_revision_invalid": "Zmiana źródła musi być pozytywna.",
+  "ender.storage.migration_source_missing": "Dokument źródłowy jest niedostępny.",
+  "ender.storage.migration_stores_identical": "Migracja wymaga różnych źródeł i punktów docelowych."
+}

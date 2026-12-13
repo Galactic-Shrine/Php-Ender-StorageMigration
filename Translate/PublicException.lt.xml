@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.storage.source_changed">Pradinis dokumentas nuo patikrinimo buvo pakeistas.</text>
+  <text key="ender.storage.migration_revision_invalid">Šaltinio peržiūra turi būti teigiama.</text>
+  <text key="ender.storage.migration_source_missing">Šaltinio dokumentas neprieinamas.</text>
+  <text key="ender.storage.migration_stores_identical">Migracija reikalauja skirtingų šaltinių ir tikslinių atsargų.</text>
+</translations>

@@ -1,0 +1,6 @@
+{
+  "ender.storage.source_changed": "I-dokument yokuqala kubadilika emva kokufaka.",
+  "ender.storage.migration_revision_invalid": "Umthamo ye-source must be positive.",
+  "ender.storage.migration_source_missing": "I-Document Source ayikwazi.",
+  "ender.storage.migration_stores_identical": "I-migration inikeza iinkcukacha ezahlukeneyo kunye neinkcukacha ezininzi."
+}
