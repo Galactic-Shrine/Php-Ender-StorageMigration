@@ -1,32 +1,41 @@
-# Ender Storage Migration
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Package optionnel `ender/storage-migration`, indépendant d'Odyssey, des bundles et de la console. Il dépend uniquement de `ender/storage` et fonctionne avec ses magasins JSON, YAML, SQLite et MySQL.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender Storage Migration</h1>
 
-```php
-use GalacticShrine\Ender\StorageMigration\DocumentMigrator;
+<p align="center"><strong>Nom court</strong> Ender Storage Migration<br />
+<strong>Acronyme</strong> G.S.E.S.M.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
+<strong>Dépôt</strong> Php-Ender-StorageMigration<br />
+<strong>Paquet Composer</strong> ender/storage-migration</p>
 
-$Migration = new DocumentMigrator($Source, $Target);
-$Preview = $Migration->Preview('app.settings'); // lecture seule
-$Receipt = $Migration->Copy('app.settings', $Preview->SourceRevision);
-if (!$Migration->Verify($Receipt)) {
-    throw new RuntimeException('La destination a changé après la copie.');
-}
-```
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-La destination doit être absente par défaut. Une destination existante exige de passer explicitement sa révision attendue en troisième argument de Copy. Une révision périmée à la source ou à la destination provoque StorageConflictException. Une clé source absente provoque OutOfBoundsException ; un document existant contenant un tableau vide est copiable.
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-La copie conserve les types et la clé. La révision de destination suit son propre historique : une nouvelle destination commence à 1. Le reçu contient les révisions et une empreinte du contenu ; l'aperçu ne contient aucune donnée du document.
+<p align="center">Ender Storage Migration copie des documents entre deux supports de stockage Ender avec contrôle des révisions. Le transfert laisse les données sources en place. <a href="GUIDE.md">Guide technique</a>. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-## Limites explicites
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-Aucune suppression de la source, initialisation de schéma, création de dossier, énumération automatique ou migration de lots. Chaque appel porte sur un document ; plusieurs appels ne constituent pas une transaction. Préparer la destination avant usage.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-StorageMigration/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-Les magasins doivent être réellement distincts. Le même objet est refusé ; deux connexions ou objets pointant sur le même stockage ne sont pas détectables par le contrat abstrait. Ne pas utiliser d'alias de la source comme destination.
+<h2 align="center">Licence</h2>
 
-Le contrôle source porte sur l'instant de lecture. Une écriture postérieure peut avancer la source sans invalider la copie de l'instantané lu. Pour basculer une application, suspendre les écritures, sauvegarder, copier, vérifier puis changer sa configuration. Verify contrôle un instant et ne verrouille pas les écritures futures. L'empreinte n'est pas une signature et ne doit pas être exposée publiquement pour des données sensibles.
-
-Les formats historiques de configuration et Odyssey nécessitent leurs adaptateurs d'import ; ce package copie les documents déjà compatibles avec VersionedStoreInterface.
-
-## Tests
-
-Les tests sont dans ce projet. La suite transversale les exécute depuis Php-Ender-QualityAssurance. Pour une installation isolée avant publication, déclarer le dépôt local d'ender/storage dans le consommateur Composer.
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
